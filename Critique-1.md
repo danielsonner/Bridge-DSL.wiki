@@ -1,3 +1,5 @@
-Critique by: _replace with your name_
+Critique by: Jon Finnell
 
-_replace with critique_
+Something that might be good to see would be other ways that this information is currently conveyed. You mentioned BridgeBase's format, but that is clearly not meant to be human readable. You mentioned in class that you were looking at how textbooks showed hands. In what ways are those descriptions lacking?
+
+Since your language is describing a game, it doesn't really have a semblance of execution. This is totally fine from a language design standpoint, but for the project it might be useful to create a tool that uses your language. Maybe something that converts your language to an image or video. That's probably pretty hard, so you could also translate it to BridgeBase's format to just make use of their visualization. Since this is a tool which makes use of your language and not a compiler/interpreter for your language, it only would need to support a subset, e.g. maybe it only handles the auction phase and not the trick taking parts.
