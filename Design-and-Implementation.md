@@ -15,7 +15,7 @@ For this section I will enumerate use cases that I would like to support.
 2. Entering a hand diagram for four players and just displaying two or three of the hands.
 3. Entering a hand diagram for three players and displaying all four hands (using autocompletion)
 4. Any of the above plus entering and displaying an auction.
-5. Entering a partial auction and one hand and displaying the hand and auction
+5. Entering a partial auction and 1-4 hands and displaying the hands and partial auction
 6. Entering a hand and a sequence of players and generating two diagrams: one at the start and one after n tricks
 7. The same as above but just one diagram after n tricks
 8. Entering the auction and the sequence of players and the hands and displaying the auction, the hand at the start, and the sequencee of plays.
