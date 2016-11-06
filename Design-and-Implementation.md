@@ -9,5 +9,14 @@ If there are illegal bids, card play sequences, or hands (e.g. 14 cards in a han
 
 The only other computer DSL in my domain that I am aware of is the .lin format offered by bridgebase.  I have talked about this format in the project description and plan.  The primary reasons I think there is a need for my DSL even though the .lin format exists is that it is not very human readable or easy to enter a hand in the .lin format and aside from uploading to BridgeBase.com I'm not sure how to easily do things with the .lin format.  There are also "DSLs" used to describe bridge hands in speech where many bridge players use slang terms and abbreviations to talk about the hand.  For instance one might say "I was white on red" to denote that their partnership was not vulnerable and the other partnership was vulnerable. They might also says something like "I opened one spade in 3rd seat and partner raised to two ending the auction" by which one can infer that the opponents passed throughout and that before the opening bidders bid there were two passes and that after the opening bid of 1s the opener passed. Similar slang exists for describing ones hand or the opponents hand such as saying I held "Ace King fifth, three small, jack tight, queen fourth" would convey the hand AKxxx of spades, xxx of hearts, J of diamonds, and Qxxx of clubs (where x denotes a small spot card). Finally, there is the domain of bridge writing, which contains hand and auction diagrams as well as end positions.  These are fairly uniform, although there is still some differences.  I have a somewhat extensive library of bridge books that I can use to examine the diagrams and auctions. Also [this](http://www.rpbridge.net/7z69.htm) is by a bridge write I have a great deal of respect for and gives his opinion on how hands should be formatted in text.
 ## Example computations
-
+For this section I will enumerate use cases that I would like to support.
+1. Entering a hand diagram for four players and displaying it in full
+2. Entering a hand diagram for four players and just displaying two or three of the hands.
+3. Entering a hand diagram for three players and displaying all four hands (using autocompletion)
+4. Any of the above plus entering and displaying an auction.
+4. Entering a partial auction and one hand and displaying the hand and auction
+5. Entering a hand and a sequence of players and generating two diagrams: one at the start and one after n tricks
+6. The same as above but just one diagram after n tricks
+7. Entering the auction and the sequence of players and the hands and displaying the auction, the hand at the start, and the sequencee of plays.
+5. Any of the above plus showing the vulnerability.
 ## Language implementation
