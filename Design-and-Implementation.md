@@ -20,4 +20,5 @@ For this section I will enumerate use cases that I would like to support.
 7. The same as above but just one diagram after n tricks
 8. Entering the auction and the sequence of players and the hands and displaying the auction, the hand at the start, and the sequencee of plays.
 9. Any of the above plus showing the vulnerability.
+
 ## Language implementation
