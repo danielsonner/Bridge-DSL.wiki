@@ -22,3 +22,7 @@ For this section I will enumerate use cases that I would like to support.
 9. Any of the above plus showing the vulnerability.
 
 ## Language implementation
+I will write this as an internal language.  There are two main reasons I want to write this as internal.  The first reason is that it will allow it to be easily incorporated into other types of bridge playing software.  If people want to write a bot to play bridge while my DSL won't support doing this, they could use my DSL for the hand record and then use the host language to write the bot.  Additionally if one wants to write a bridge playing program for humans to play on, one could leverage my DSL with the host language to make this happen, using my DSL to keep track of the hand that is dealt and the auction as it is progressing.  The second reason is that I really like the techniques for writing internal DSLs and I'd like to use this project as a chance to further explore those techniques.  
+
+I will use Scala as my host language since we have spent a fair amount of class time learning internal techniques in scala and scala is designed as a DSL playground.
+
