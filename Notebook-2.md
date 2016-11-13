@@ -73,10 +73,12 @@ you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
 I think the most pressing issue is entering hands in a more nice manner. Aside from that there is still a little bit of incantation in the Program.scala that I would like to remove. Additionally there are a number of features I would like to add, such as inferring a 4th hand.
+
 **What questions do you have for your critique partners? How can they best help
 you?**
 
 How does the design so far seem to you, understanding that the playDiagram clearly needs improvement? Do you have thoughts about what features you think should be a high priority?
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
 
