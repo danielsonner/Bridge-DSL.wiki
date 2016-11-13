@@ -2,7 +2,7 @@
 
 ## Last week's critique
 
-I've added suit symbols based off last week's critique and I like it much better. I'm on the fence about whether to omit the dash or not. Certainly I don't want the user to have to type it but I think I like having the dash there even when is the suit symbol showing that there is obviously a void. I also like the idea about inferring a hand based of previous inputs. I didn't get to implementing it this week because I think there were some more core fundamental features that had priority and I also really wanted to make the users entering basic information look nicer (via literal extensions and such). I plan on implementing thee possibility to infer a hand based off the other 3 hands in future week(s).
+I've added suit symbols based off last week's critique and I like it much better. I'm on the fence about whether to omit the dash or not for a voided suit. Certainly I don't want the user to have to type it but I think I like having the dash there even when is the suit symbol showing that there is obviously a void. I also like the idea about inferring a hand based of previous inputs. I didn't get to implementing it this week because I think there were some more core fundamental features that had priority and I also really wanted to make the users entering basic information look nicer (via literal extensions and such). I plan on implementing thee possibility to infer a hand based off the other 3 hands in future week(s).
 
 ## Description
 
