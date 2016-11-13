@@ -72,7 +72,7 @@ I still need to implement only showing some hands (i.e. hiding particular hands)
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
-I think the most pressing issue is entering hands in a more nice manner. Aside from that there is still a little bit of incantation in the Program.scala that I would like to remove. Additionally there are a number of features I would like to add, such as inferring a 4th hand.
+I think the most pressing issue is cards played in a nicer manner. Aside from that there is still a little bit of incantation in the Program.scala that I would like to remove. Additionally there are a number of features I would like to add, such as inferring a 4th hand.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
