@@ -24,6 +24,7 @@ At this point I think I am just adding features. The list of features that I thi
 * Make an external DSL
 * Perhaps human speech like description of played hand to hand
 * Double dummy analysis of a hand (definitely won't get to during class)
+
 If I want to take a break from adding features other things I could do are add unit testing and documentation.
 
 **What questions do you have for your critique partners? How can they best help
