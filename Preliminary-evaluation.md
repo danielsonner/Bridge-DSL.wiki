@@ -27,3 +27,4 @@ What is left on this project I believe is primarily supporting more features.  C
 * Nicer errors
 * Make an external DSL
 * Perhaps human speech like description of played hand to hand
+* Double dummy analysis of a hand (definitely won't get to during class)
