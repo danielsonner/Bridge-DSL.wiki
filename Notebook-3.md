@@ -13,6 +13,7 @@ This week I was primarily adding vulnerability and features. It took a bit of th
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
+
 At this point I think I am just adding features. The list of features that I think might be cool to have are the following.  I know I won't be able to get to all of them in the scope of this class, but hopefully I will be able to get to a many of them.
 * Improve Hiding Certain Hands
 * Annotations for play and bidding
@@ -27,8 +28,10 @@ If I want to take a break from adding features other things I could do are add u
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+
 What do you think of the design decision for how to enter vulnerability? [This](https://github.com/danielsonner/Bridge-DSL/blob/master/internal/src/Program.scala) sample program shows how I am displaying the vulnerability None Vul.
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
 About 3 hours I think.
