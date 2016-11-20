@@ -3,7 +3,7 @@ To evaluate my design I have shown it to my review group and had them try to wor
 Auctions are entered with bids separated by spaces.
 Use - to indicate no ability to bid (P for pass). W always starts the bidding.
 Hands are entered as strings with 's', 'h', 'd', and 'c' to indicate the end of a suit
-To create a deal, the incantation Deal(N,E,W,S) must be used where N, E, S, W are hands.
+To create a deal, the incantation Deal(N,E,S,W) must be used where N, E, S, W are hands.
 Deals and auction have display functions.
 ```
 I think their ability to do this is a good sign that it is meeting its goal of being simple and intuitive. I did not, however, test their ability to use some of the features.  At some point I think I should probably create some more documentation to help users understand how to use the language. I'm particularly pleased, however, that they were able to do a basic and still very useful thing with the language.
