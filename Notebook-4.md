@@ -2,13 +2,27 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+One of the bigger design choices this week was deciding how to add annotations for artificial bids. [Last week's critique](https://github.com/danielsonner/Bridge-DSL/wiki/Critique-4) offered a couple of great suggestions. Liked the suggested syntax which was
+```
+"1H: Renata miscounted points and bid too ambitiously, it should have been 2H"
+```
+however some calls such as double (x) and redouble (xx) can be repeated in an auctions so I think doing this would create some ambiguity with the suggested syntax. I agree with the idea that the user shouldn't have to renumber all the bids on their own if they forgot to put in one, so I decided to use the syntax of adding an * to the artificial bid in the auction and then adding the description in an annotations object where different annotations are separated by spaces. See the [scientific auction](https://github.com/danielsonner/Bridge-DSL/blob/master/internal/src/Program.scala) for how this syntax works. The scientific auction looks like this:
+```
+ W   N   E   S
+ -   P   2♦¹ P  
+2NT² P   3♥³ P  
+4NT⁴ P   5♥⁵ P  
+ 6♣⁶ P   6♠⁷ P  
+ 7♠  P   P   P  
+
+1. Precision: 10-15 HCP; 4414, 4405, or (43)15 shape
+2. Asking
+3. 4=3=1=5, non-minimum
+4. RKC for spades
+5. 2 keycards without the spade Q
+6. Club suit ask
+7. AK or KQ in clubs
+```
 
 ## Description
 
